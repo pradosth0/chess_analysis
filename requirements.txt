@@ -1,0 +1,2 @@
+chess>=1.11
+anthropic>=2.20
